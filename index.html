@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>andra-spamngl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="andra-spamngl home"><span class="brand-mark">a.</span><span>andra<span class="muted">-spamngl</span></span></a>
+    <button class="home-toggle" id="homeToggle" aria-label="Buka menu"><span class="home-glyph">⌂</span></button>
+  </header>
+
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <div class="drawer-head"><div><small>NAVIGASI</small><h2>menu utama</h2></div><button class="icon-btn" id="closeMenu" aria-label="Tutup menu">×</button></div>
+    <nav class="nav-grid" id="navGrid">
+      <button class="nav-item active" data-page="home"><span>⌂</span><b>beranda</b><small>overview</small></button>
+      <button class="nav-item" data-page="tool"><span>✦</span><b>ngl helper</b><small>siapkan pesan</small></button>
+      <button class="nav-item" data-page="stats"><span>◫</span><b>statistik</b><small>aktivitas lokal</small></button>
+      <button class="nav-item" data-page="contacts"><span>◎</span><b>kontak</b><small>hubungi andra</small></button>
+      <button class="nav-item" data-page="about"><span>◇</span><b>tentang</b><small>informasi web</small></button>
+    </nav>
+    <p class="drawer-foot">andra-spamngl <span>•</span> personal toolkit</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="eyebrow"><i></i> PERSONAL WEB TOOLKIT</div>
+        <h1>make it<br><em>simple.</em></h1>
+        <p class="lead">ruang kecil untuk menyiapkan pesan, mengatur aktivitas, dan menemukan semua kontak andra.</p>
+        <div class="hero-actions"><button class="primary" data-go="tool">buka ngl helper <span>↗</span></button><button class="quiet" data-go="contacts">lihat kontak</button></div>
+        <div class="hero-orbit"><div class="orbit-core">a<span>.</span></div><span class="orbit-tag tag-one">ANDRA / 01</span><span class="orbit-tag tag-two">WEB TOOLKIT</span></div>
+      </div>
+      <div class="section-heading"><div><small>QUICK ACCESS</small><h2>akses cepat</h2></div><span class="tiny-label">01 — 04</span></div>
+      <div class="quick-grid">
+        <button class="quick-card" data-go="tool"><span class="quick-icon">✦</span><b>ngl helper</b><small>susun pesan secara manual</small><span class="card-arrow">↗</span></button>
+        <button class="quick-card" data-go="stats"><span class="quick-icon">◫</span><b>statistik</b><small>lihat aktivitas di perangkat ini</small><span class="card-arrow">↗</span></button>
+        <button class="quick-card" data-go="contacts"><span class="quick-icon">◎</span><b>kontak</b><small>temukan sosial media andra</small><span class="card-arrow">↗</span></button>
+        <button class="quick-card" data-go="about"><span class="quick-icon">◇</span><b>tentang web</b><small>info dan panduan singkat</small><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="notice"><span>✧</span><p><b>dibuat untuk penggunaan yang wajar.</b><br>helper ini menyiapkan pesan, bukan mengirim spam otomatis.</p></div>
+    </section>
+
+    <section class="page" id="page-tool">
+      <div class="page-intro"><div class="eyebrow"><i></i> MESSAGE WORKSPACE</div><h1>ngl <em>helper.</em></h1><p>siapkan satu pesan, salin, lalu kirim sendiri melalui halaman NGL.</p></div>
+      <div class="panel">
+        <label for="nglUrl">NGL LINK</label><input id="nglUrl" type="url" placeholder="https://ngl.link/username" inputmode="url">
+        <label for="message">PESAN KAMU</label><textarea id="message" rows="5" maxlength="500" placeholder="tulis pesan yang ingin kamu kirim..."></textarea>
+        <div class="field-meta"><span id="charCount">0 / 500</span><span>pesan dikirim manual</span></div>
+        <div class="button-row"><button class="primary" id="copyMessage">salin pesan <span>⧉</span></button><button class="secondary" id="openNgl">buka NGL ↗</button></div>
+        <p class="feedback" id="toolFeedback" aria-live="polite">isi link dan pesan terlebih dahulu.</p>
+      </div>
+      <div class="tip-card"><span>✧</span><div><b>gunakan dengan bijak</b><p>hindari pesan berulang, ancaman, atau mengganggu orang lain. tidak ada fitur auto-send atau pengiriman massal di halaman ini.</p></div></div>
+    </section>
+
+    <section class="page" id="page-stats">
+      <div class="page-intro"><div class="eyebrow"><i></i> LOCAL OVERVIEW</div><h1>your <em>activity.</em></h1><p>ringkasan penggunaan fitur pada browser ini.</p></div>
+      <div class="stats-grid">
+        <article class="stat-card"><small>HALAMAN DIBUKA</small><strong id="pageViews">0</strong><span>kunjungan halaman</span></article>
+        <article class="stat-card"><small>PESAN DISALIN</small><strong id="copiedCount">0</strong><span>di perangkat ini</span></article>
+        <article class="stat-card"><small>SESI SAAT INI</small><strong id="sessionTime">00:00</strong><span>waktu sejak web dibuka</span></article>
+        <article class="stat-card"><small>STATUS</small><strong class="status-online">online</strong><span>antarmuka siap digunakan</span></article>
+      </div>
+      <div class="panel slim"><div class="panel-title"><div><small>ACTIVITY</small><h3>aktivitas terbaru</h3></div><span class="live-dot"></span></div><div id="activityList" class="activity-list"><p class="empty-state">belum ada aktivitas. mulai jelajahi website ini.</p></div><button class="text-button" id="resetStats">reset statistik lokal ↺</button></div>
+      <p class="micro-note">statistik hanya disimpan di browser perangkat ini. data tidak dikirim ke server.</p>
+    </section>
+
+    <section class="page" id="page-contacts">
+      <div class="page-intro"><div class="eyebrow"><i></i> GET IN TOUCH</div><h1>find <em>andra.</em></h1><p>terhubung melalui platform berikut.</p></div>
+      <div class="contact-list">
+        <a class="contact-card" href="https://wa.me/6285137662994" target="_blank" rel="noopener"><span class="contact-symbol">◉</span><span><small>WHATSAPP</small><b>chat andra</b><em>+62 851-3766-2994</em></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.tiktok.com/@qpirf" target="_blank" rel="noopener"><span class="contact-symbol">♪</span><span><small>TIKTOK</small><b>@qpirf</b><em>lihat konten terbaru</em></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.instagram.com/lovpyi/" target="_blank" rel="noopener"><span class="contact-symbol">◎</span><span><small>INSTAGRAM</small><b>@lovpyi</b><em>kunjungi profil instagram</em></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://whatsapp.com/channel/0029Vb3BMtW9cDDipklDhE1A" target="_blank" rel="noopener"><span class="contact-symbol">▣</span><span><small>WHATSAPP CHANNEL</small><b>andra channel</b><em>update dan informasi</em></span><strong>↗</strong></a>
+      </div>
+    </section>
+
+    <section class="page" id="page-about">
+      <div class="page-intro"><div class="eyebrow"><i></i> ABOUT THIS PROJECT</div><h1>built with<br><em>purpose.</em></h1><p>andra-spamngl adalah personal web toolkit dengan tampilan ringkas dan navigasi yang dibuat untuk mobile.</p></div>
+      <div class="panel about-panel"><div class="about-row"><span>01</span><div><b>mobile first</b><p>layout responsif untuk layar ponsel dan desktop.</p></div></div><div class="about-row"><span>02</span><div><b>quick navigation</b><p>menu menyusut saat halaman digulir dan dapat dibuka lewat tombol home.</p></div></div><div class="about-row"><span>03</span><div><b>privacy minded</b><p>statistik dan penghitung aktivitas disimpan secara lokal di browser.</p></div></div><div class="about-row"><span>04</span><div><b>manual message helper</b><p>membantu menyiapkan pesan tanpa mengotomatisasi pengiriman massal.</p></div></div></div>
+      <div class="footer-mark">andra-spamngl <span>© 2026</span></div>
+    </section>
+  </main>
+
+  <div class="drag-hint" id="dragHint">tahan menu, lalu geser untuk berpindah</div>
+  <script src="app.js"></script>
+</body>
+</html>
